@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        let random = Math.random();
+        let adjective;
+        let shop;
+        let other_name;
+        let result;
+
+        let random_adj = Math.random() * 2;
+        let random_shop = Math.random() * 2;
+        let random_other = Math.random() * 2;
+
+        // random adjective name
+        if (0.3 > random_adj > 0) {
+
+            adjective = "Crazy";
+        }
+        else if (0.6 > random_adj > 0.3) {
+            adjective = "Fire";
+        }
+        else {
+            adjective = "Amazing";
+        }
+
+        // random shop name
+        if (0.3 > random_shop > 0) {
+
+            shop = "engine";
+        }
+        else if (0.6 > random_shop > 0.3) {
+            shop = "food";
+        }
+        else {
+            shop = "garments";
+        }
+
+        // random other name
+        if (0.3 > random_other > 0) {
+
+            other_name = "bros";
+        }
+        else if (0.6 > random_other > 0.3) {
+            other_name = "limited";
+        }
+        else {
+            other_name = "hub";
+        }
+
+        result = adjective + " " + shop + " " + other_name;
+
+        console.log(result);
+
+        </script>
+
+        </body>
+</html >
+    
